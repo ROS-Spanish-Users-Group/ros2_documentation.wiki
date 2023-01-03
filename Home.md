@@ -1,5 +1,7 @@
 # Convenios de traducción
 
+Esta página es una referencia ante ambigüedades y convenios en la traducción de la documentación de ROS 2.
+
 * Hablar de "tú", no de "usted"
 
 Topics -> Topics\
@@ -8,4 +10,5 @@ Subscriber -> Suscriptor\
 Fat binaries -> Binarios pesados\
 Source the setup file -> Ejecuta ``source`` con el archivo de setup\
 Pull the Docker image -> Extráe la imagen de Docker\
-source checkout -> Fuentes obtenidos
+Source checkout -> Fuentes obtenidos\
+Supported -> Soportado

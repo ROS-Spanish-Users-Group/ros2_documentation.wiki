@@ -14,4 +14,6 @@ Source checkout -> Fuentes obtenidos\
 Supported -> Soportado\
 Pre-release -> Pre-release\
 Build the sources -> Compila las fuentes\
+Libraries -> Bibliotecas\
+
 

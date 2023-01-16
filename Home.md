@@ -15,5 +15,9 @@ Supported -> Soportado\
 Pre-release -> Pre-release\
 Build the sources -> Compila las fuentes\
 Libraries -> Bibliotecas\
+Launcher -> Launcher
+Monitoring -> Monitorizar
+Run -> Ejecutar
+
 
 
